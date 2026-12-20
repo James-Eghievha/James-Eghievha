@@ -1,7 +1,7 @@
 <!-- README.md — GitHub Profile for James Eghievha -->
 <h1 align="center" style="margin-bottom:0.2rem;">Hi 👋, I'm <strong>James Eghievha</strong></h1>
 <p align="center" style="margin-top:0.1rem;">
-  <em>ALX Cohort 3 • Front-end Developer • Aspiring Full-Stack Engineer</em>
+  <em>• Full-Stack Developer •</em>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 ---
 
 ## About Me
-> “I’m currently learning through ALX Cohort 3, focusing on software engineering with a pro back-end emphasis.”
+>
 
 **Why I started software engineering:**  
 I was inspired by the endless possibilities of technology to solve problems, create opportunities, and empower communities.  
@@ -37,7 +37,7 @@ I was inspired by the endless possibilities of technology to solve problems, cre
 
 ## Skills & Tools
 <div>
-  <strong>Languages:</strong> HTML5, CSS3, JavaScript (ES6+), TypeScript (learning)  
+  <strong>Languages:</strong> HTML5, CSS3, JavaScript (ES6+), TypeScript   
   <strong>Frameworks & Libraries:</strong> React, Next.js, Tailwind CSS, Bootstrap  
   <strong>Tooling:</strong> Git, GitHub, Vite, Webpack, npm, yarn  
   <strong>Design & Others:</strong> Figma, Responsive Design, Accessibility (a11y)
@@ -79,12 +79,12 @@ I was inspired by the endless possibilities of technology to solve problems, cre
 ---
 
 ## Experience & Education
-- **Software Engineer in Training** — ALX Cohort 3 (Front-end focused, project-based learning)  
+- **Software Engineer ** — 
 - **Navy Background:** Developed discipline, teamwork, and problem-solving mindset while serving in technical operations.  
 
 **Education:**  
 - **National Open University of Nigeria – Lagos, Nigeria**  
-  *PgD, Information Technology (In progress), Expected Completion: December 2025*  
+  *PgD, Information Technology (Done), Expected Completion: December 2025*  
 
 - **Nigerian Navy Institute of Technology – Delta, Nigeria**  
   *HND, Marine Engineering (Jan 2020 – Dec 2022)*  
@@ -93,12 +93,6 @@ I was inspired by the endless possibilities of technology to solve problems, cre
   *ND, Chemical Engineering (Nov 2013 – Sept 2015)*  
 
 ---
-
-## Contributions & Highlights
-- 🔭 Currently building: **New portfolio features & mini-projects** to expand my showcase.  
-- 🌱 Actively learning: TypeScript, advanced React patterns, and CI/CD workflows.  
-- 💬 Sharing knowledge: Writing about responsive design and front-end best practices.  
-- 📫 Reach me via contact links below.  
 
 ---
 
